@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPA gestora de casos · Antequera</title>
+<style>
+:root{--navy:#0e2d4a;--teal:#0096a0;--lt:#e2f4f6;--or:#f58c3c}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--navy);background:#f6fbfc;line-height:1.55}
+header{background:var(--navy);color:#fff;padding:14px 20px;position:sticky;top:0;z-index:5}
+header .in{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+header b{font-size:1.1rem}
+nav a{color:#cfeff2;text-decoration:none;margin-right:16px;font-size:.95rem}
+nav a:hover{color:#fff}
+main{max-width:1000px;margin:auto;padding:20px}
+.hero{background:linear-gradient(135deg,var(--teal),#006d79);color:#fff;border-radius:18px;padding:32px 28px;margin:12px 0 20px}
+.hero h1{margin:0 0 6px;font-size:2rem}
+.hero p{margin:0;opacity:.95}
+.notice{background:#fff4e8;border-left:6px solid var(--or);border-radius:10px;padding:14px 18px;margin:18px 0}
+section{margin:28px 0}
+h2{border-bottom:3px solid var(--teal);padding-bottom:6px}
+video{width:100%;border-radius:14px;background:#000;max-height:70vh}
+.card{background:#fff;border:1px solid #bfe3e7;border-radius:14px;padding:16px 18px;margin:12px 0}
+.card h3{margin:0 0 6px}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;padding:10px 18px;border-radius:10px;font-weight:600}
+.btn:hover{background:#007c85}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+footer{max-width:1000px;margin:30px auto;padding:0 20px 30px;font-size:.85rem;color:#4a6478}
+</style>
+</head>
+<body>
+<header><div class="in"><b>EPA gestora de casos · Antequera</b>
+<nav><a href="#video">Vídeo</a><a href="#presentacion">Presentación</a><a href="#documentos">Documentos</a></nav></div></header>
+<main>
+<div class="hero"><h1>EPA gestora de casos</h1><p>Material educativo sobre la EPOC para pacientes y cuidadores. Documentos de referencia, vídeo y presentación.</p></div>
+<div class="notice"><b>Aviso.</b> Material educativo de apoyo. No sustituye a su médica, médico ni enfermera. Los dos documentos de partida son de 2009: sirven como base de autocuidado, pero la medicación y las cifras pueden haber cambiado y deben contrastarse con documentos actuales.</div>
+
+<section id="video"><h2>Vídeo: vivir mejor con la EPOC</h2>
+<video controls preload="metadata" poster="2-poster.jpg" src="1-epa-gestora-casos.mp4"></video>
+<p>Resumen en vídeo de la guía y del manual, en motion graphics.</p></section>
+
+<section id="presentacion"><h2>Presentación</h2>
+<div class="card"><h3>Presentación fotográfica en PowerPoint</h3>
+<p>Presentación de más de 40 diapositivas sobre la EPOC, creada a partir de los dos documentos.</p>
+<a class="btn" href="1-epa-gestora-casos.pptx" download>Descargar PowerPoint</a></div></section>
+
+<section id="documentos"><h2>Documentos de referencia</h2>
+<div class="grid">
+<div class="card"><h3>Guía de información para pacientes: conozca cómo vivir mejor con la EPOC</h3><p>Consejería de Salud, Junta de Andalucía (2009). Qué es la EPOC, seis hábitos para vivir mejor, medicación e inhaladores, descompensaciones, EPOC avanzada, oxigenoterapia domiciliaria y programa de caminatas.</p></div>
+<div class="card"><h3>Manual de rehabilitación respiratoria para personas con EPOC</h3><p>Escuela de Pacientes, Escuela Andaluza de Salud Pública y Consejería de Salud (2009). Caminar, bicicleta estática, ejercicios respiratorios y de brazos, cuándo no hacer ejercicio y hoja de control.</p></div>
+</div></section>
+</main>
+<footer>Material de estudio y apoyo, no oficial. Contenido basado únicamente en los documentos citados. Sin datos de pacientes.</footer>
+</body></html>
