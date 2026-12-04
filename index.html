@@ -27,6 +27,7 @@ video{width:100%;border-radius:14px;background:#000;max-height:70vh}
 .btn:hover{background:#007c85}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 footer{max-width:1000px;margin:30px auto;padding:0 20px 30px;font-size:.85rem;color:#4a6478}
+.vw{margin:1rem 0}.vw img{width:100%;height:auto;display:block;border-radius:8px;background:#eee;aspect-ratio:1280/714}.vc{display:flex;gap:.6rem;align-items:center;justify-content:center;margin-top:.6rem}.vc button{font-size:1rem;padding:.5rem 1rem;border:0;border-radius:6px;background:#1a5f7a;color:#fff;cursor:pointer}.vc span{min-width:5rem;text-align:center}
 </style>
 </head>
 <body>
@@ -48,7 +49,9 @@ footer{max-width:1000px;margin:30px auto;padding:0 20px 30px;font-size:.85rem;co
 <p>Resumen en vídeo (9 minutos) de una conversación de trabajo del 4 de diciembre sobre cómo se coordina la gestión de casos con atención primaria, la telemonitorización, los informes, la UCA y el test de deglución. Basado en una transcripción automática: algunas siglas están por confirmar. No contiene datos de pacientes.</p></section>
 
 <section id="presentacion"><h2>Presentación: Guía integral de la EPOC</h2>
-<p>Presentación de 30 diapositivas con imágenes, para usar en consulta o en sesiones educativas. Descarga en PowerPoint (15 MB).</p>
+<p>Presentación de 30 diapositivas, para usar en consulta o en sesiones educativas. Pásalas aquí con los botones o con las flechas del teclado, o descarga el PowerPoint (15 MB).</p>
+<div class="vw" id="vw" tabindex="0" aria-label="Visor de diapositivas"><img id="vimg" src="1-s01.jpg" alt="Diapositiva 1 de 30"><div class="vc"><button type="button" id="vp" aria-label="Diapositiva anterior">&larr; Anterior</button><span id="vn">1 / 30</span><button type="button" id="vx" aria-label="Diapositiva siguiente">Siguiente &rarr;</button></div></div>
+<script>(function(){var N=30,i=1,im=document.getElementById('vimg'),n=document.getElementById('vn');function f(k){return k+'-s'+(k<10?'0':'')+k+'.jpg'}function go(k){i=(k<1)?N:(k>N?1:k);im.src=f(i);im.alt='Diapositiva '+i+' de '+N;n.textContent=i+' / '+N;var p=new Image();p.src=f(i<N?i+1:1)}document.getElementById('vp').onclick=function(){go(i-1)};document.getElementById('vx').onclick=function(){go(i+1)};document.getElementById('vw').addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(i-1);if(e.key==='ArrowRight')go(i+1)})})();</script>
 <div class="card"><h3>Guía integral de la EPOC (PowerPoint)</h3><p>Resumen visual de la guía y del manual de rehabilitación respiratoria. Cada diapositiva es una imagen con su texto.</p><a class="btn" href="1-epoc-presentacion.pptx" download>Descargar la presentación (.pptx)</a></div>
 <div class="notice"><b>Aviso.</b> La presentación se basa en documentos de 2009. La medicación y las cifras (por ejemplo, la prevalencia del 9,1 %) pueden haber cambiado y deben contrastarse con documentos actuales, como los de la sección «Documentos oficiales actualizados». No sustituye a su médica, médico ni enfermera.</div></section>
 
